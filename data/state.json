@@ -378,7 +378,10 @@
     "rss:618e334dd390884284139adadae09a50ea90ca19",
     "rss:5a5f127d0365f04259d182c336e705fa0c385cb0",
     "rss:61cbab3e2c300d6faaf3c6a6c20f4a2b8344cde9",
-    "rss:fc2d6359d95f920f4b47a8a228ef4f07068fe3eb"
+    "rss:fc2d6359d95f920f4b47a8a228ef4f07068fe3eb",
+    "rss:c3b5897562c217de4e882af98be1c4fef4967a29",
+    "rss:40c091bfaa5a9b78537b63920785d5c2f8e29d40",
+    "rss:1dc3731f90e4abc1dbde9693d967237b47135933"
   ],
   "ignored": [
     "urn:sha1:84c5e4fab9171b7101ebe8adf57e034a84ac96ff",
@@ -773,7 +776,9 @@
     "rss:02a5578a58480e900d088ab086e2ef24e1432a25",
     "rss:a7b1fcdac145d15b289ac43673b97da41818d844",
     "rss:093c5b1f664dada9255aaff5f65e6c000feca515",
-    "rss:2828ac0aff58418bd5a45907e9fb4ac3e3851427"
+    "rss:2828ac0aff58418bd5a45907e9fb4ac3e3851427",
+    "rss:85d2a52c0559b8b295f7a60e0eb37db46d6235b0",
+    "rss:d6fea181812ab28eb9087c61f0f2411ef8b3dfd8"
   ],
   "pending": {
     "rss:c4b291e3ccab44a8c8210f94011ae38b2f58f57f": {
